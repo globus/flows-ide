@@ -13,7 +13,7 @@
     "@globus/sdk": "6.6.0"
   },
   "dependencies": {
-    "@dagrejs/dagre": "^3.1.4",
+    "@dagrejs/dagre": "^3.1.5",
     "@globus/i18n": "^0.1.0",
     "@globus/react-auth-context": "^0.4.0",
     "@globus/react-components": "6.8.0",
